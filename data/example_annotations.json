@@ -1,0 +1,77 @@
+{
+  "info": {
+    "description": "Vision-Language Grounding Dataset - Example",
+    "version": "1.0",
+    "date_created": "2026-01-31",
+    "num_images": 2,
+    "num_annotations": 4
+  },
+  "images": [
+    {
+      "id": "img_001",
+      "file_name": "images/living_room_001.jpg",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "img_002",
+      "file_name": "images/street_scene_002.jpg",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "annotations": [
+    {
+      "id": "ann_001",
+      "image_id": "img_001",
+      "query": "the brown leather couch in the center of the room",
+      "bbox": {
+        "x": 280.0,
+        "y": 320.0,
+        "width": 720.0,
+        "height": 280.0
+      },
+      "category": "couch",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ann_002",
+      "image_id": "img_001",
+      "query": "the small black cat sleeping on the couch",
+      "bbox": {
+        "x": 450.0,
+        "y": 340.0,
+        "width": 120.0,
+        "height": 80.0
+      },
+      "category": "cat",
+      "difficulty": "medium"
+    },
+    {
+      "id": "ann_003",
+      "image_id": "img_002",
+      "query": "the red car parked on the left side of the street",
+      "bbox": {
+        "x": 150.0,
+        "y": 450.0,
+        "width": 380.0,
+        "height": 220.0
+      },
+      "category": "car",
+      "difficulty": "easy"
+    },
+    {
+      "id": "ann_004",
+      "image_id": "img_002",
+      "query": "the person in blue jacket crossing the street near the traffic light",
+      "bbox": {
+        "x": 890.0,
+        "y": 380.0,
+        "width": 85.0,
+        "height": 210.0
+      },
+      "category": "person",
+      "difficulty": "hard"
+    }
+  ]
+}
